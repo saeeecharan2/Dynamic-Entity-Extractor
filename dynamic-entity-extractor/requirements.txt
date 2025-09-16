@@ -1,0 +1,17 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.4
+python-multipart==0.0.9
+unstructured==0.15.6
+unstructured-inference==0.7.33
+pypdf==4.3.1
+spacy==3.7.5
+transformers==4.42.4
+torch>=2.1.0
+regex==2024.5.15
+
+
+# pip install -r requirements.txt   
+
+
+# uvicorn app.main:app 
